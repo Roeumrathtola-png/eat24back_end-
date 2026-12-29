@@ -1,0 +1,22 @@
+# Environment variables (security)
+node_modules
+.env
+.env.local
+.env.development
+.env.production
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
